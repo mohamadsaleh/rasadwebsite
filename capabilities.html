@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>توانمندی‌ها و راهکارها | رصد پویان شریف</title>
+  <meta name="description" content="توانمندی‌های رصد پویان شریف: الگوریتم‌های بومی بینایی ماشین، اجرا روی سخت‌افزار لبه‌ای، عملکرد آفلاین و پایدار؛ راهکارهای صنعت، کشاورزی، امنیت و رباتیک.">
+  <meta name="keywords" content="الگوریتم بومی بینایی ماشین, Edge AI, پردازش لبه‌ای, راهکار صنعتی, کنترل کیفیت, رباتیک">
+  <meta name="theme-color" content="#060a12">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/light-theme.css">
+  <link rel="canonical" href="https://www.rasadpouyan.ir/capabilities.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="توانمندی‌ها و راهکارهای رصد پویان شریف">
+  <meta property="og:description" content="الگوریتم بومی، اجرای لبه‌ای و عملکرد پایدار آفلاین؛ از ایده تا استقرار در محیط واقعی.">
+  <meta property="og:image" content="https://www.rasadpouyan.ir/assets/article-vision.jpg">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      var saved = null;
+      try { saved = localStorage.getItem("rps-theme"); } catch (e) {}
+      var param = null;
+      try { param = new URLSearchParams(window.location.search).get("theme"); } catch (e) {}
+      var theme = (param === "light" || param === "dark")
+        ? param
+        : (saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+      d.setAttribute("data-theme", theme);
+      if (param === "light" || param === "dark") {
+        try { localStorage.setItem("rps-theme", theme); } catch (e) {}
+      }
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "light" ? "#f3f7fb" : "#060a12");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="رصد پویان شریف — صفحه اصلی">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="#0a1520" stroke="#1b3243"/>
+          <path d="M10 24c4.5-8 9.2-12 14-12s9.5 4 14 12c-4.5 8-9.2 12-14 12s-9.5-4-14-12Z" stroke="#5eead4" stroke-width="1.6" opacity=".85"/>
+          <circle cx="24" cy="24" r="5.2" stroke="#5eead4" stroke-width="1.6"/>
+          <circle cx="24" cy="24" r="1.9" fill="#2fe0c2"/>
+          <path d="M14.5 14.5h-4v4M33.5 14.5h4v4M14.5 33.5h-4v-4M33.5 33.5h4v-4" stroke="#2fe0c2" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">رصد پویان شریف</span>
+          <span class="brand-en">Rasad Pouyan Sharif</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" id="primary-nav" aria-label="ناوبری اصلی">
+        <a class="nav-link" href="index.html">خانه</a>
+        <a class="nav-link" href="about.html">درباره ما</a>
+        <a class="nav-link" href="services.html">حوزه فعالیت</a>
+        <a class="nav-link is-active" href="capabilities.html" aria-current="page">توانمندی‌ها</a>
+        <a class="nav-link" href="blog.html">مقالات</a>
+        <a class="nav-link" href="contact.html">ارتباط با ما</a>
+        <a class="btn btn--primary nav-cta" href="contact.html">درخواست مشاوره تخصصی</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">
+          درخواست مشاوره تخصصی
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        </a>
+                <button class="theme-toggle" type="button" aria-label="تغییر به پوسته روشن" aria-pressed="false" title="تغییر پوسته روشن / تاریک">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="باز و بستن منوی اصلی" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">خانه</a>
+          <span class="sep">/</span>
+          <span aria-current="page">توانمندی‌ها و راهکارها</span>
+        </nav>
+        <span class="eyebrow">توانمندی‌های فنی</span>
+        <h1>عمق فنی، در خدمت <span class="text-grad">حل مسئله</span> واقعی</h1>
+        <p class="lead">ما راهکار را بر اساس داده، شرایط محیطی و الزامات عملیاتی شما می‌سازیم؛ نه بر اساس یک قالب از پیش آماده. نتیجه، سامانه‌ای است که در محیط واقعی کار می‌کند و قابل اتکاست.</p>
+        <div class="page-hero-meta">
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
+            الگوریتم بومی
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>
+            پردازش لبه‌ای
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a7 7 0 0 1 14 0"/><path d="M8.5 16a4 4 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="m3 3 18 18"/></svg>
+            عملکرد آفلاین
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">چرا رصد پویان شریف؟</span>
+          <h2 class="section-title">سه تفاوت اصلی در رویکرد مهندسی</h2>
+          <p>کیفیت یک سامانه بینایی ماشین، فقط به دقت مدل در آزمایشگاه وابسته نیست؛ به تصمیم‌های مهندسی در تمام مسیر اجرا وابسته است.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <span class="card-index">۰۱</span>
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9 3 3-3 3M13 15h4"/><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 8h.01"/></svg>
+            </div>
+            <h3>الگوریتم کاملاً بومی و سفارشی</h3>
+            <p>اتکای صرف به کتابخانه‌های آماده، راه‌حل ما نیست. مدل‌ها و منطق پردازش بر اساس داده و نیاز پروژه شما توسعه می‌یابند تا دقت، سرعت و هزینه در نقطه تعادل مناسب قرار گیرد.</p>
+          </article>
+
+          <article class="card reveal" data-delay="0.1s">
+            <span class="card-index">۰۲</span>
+            <div class="card-icon card-icon--blue">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+            </div>
+            <h3>اجرا روی سخت‌افزار لبه‌ای</h3>
+            <p>مدل‌ها برای اجرا روی دستگاه‌های لبه با توان پردازشی بالا و مصرف انرژی بهینه بهینه‌سازی می‌شوند؛ بدون نیاز به ارسال مداوم تصویر به سرور یا ابر.</p>
+          </article>
+
+          <article class="card reveal" data-delay="0.2s">
+            <span class="card-index">۰۳</span>
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v6c0 5 4 8 9 9 5-1 9-4 9-9V7l-9-5Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>پایداری در شرایط سخت</h3>
+            <p>عملکرد پایدار در محیط‌های صنعتی با گردوغبار، نوسان نور و ارتعاش؛ همراه با قابلیت کار آفلاین و عدم وابستگی به اینترنت برای تداوم تولید.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">معماری راهکار</span>
+          <h2 class="section-title">از پیکسل تا فرمان کنترل</h2>
+          <p>یک مسیر داده شفاف، قابل پایش و قابل نگه‌داری؛ هر بخش از سامانه وظیفه مشخصی دارد.</p>
+        </div>
+
+        <div class="flow reveal" role="img" aria-label="جریان داده از دوربین صنعتی به پردازنده لبه، موتور بینایی، PLC یا ربات و در نهایت داشبورد پایش">
+          <div class="flow-node">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.4"/></svg>
+            <b>دوربین صنعتی</b>
+            <span>تصویر با کیفیت و نورپردازی کنترل‌شده</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></div>
+          <div class="flow-node">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
+            <b>پردازنده لبه</b>
+            <span>استنتاج بلادرنگ روی دستگاه</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></div>
+          <div class="flow-node">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            <b>موتور بینایی RPS</b>
+            <span>تشخیص، اندازه‌گیری و تصمیم</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></div>
+          <div class="flow-node">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg>
+            <b>PLC / ربات</b>
+            <span>اجرای فرمان و اقدام صنعتی</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></div>
+          <div class="flow-node">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 16V9M12 16V5M18 16v-4"/></svg>
+            <b>داشبورد / MES</b>
+            <span>پایش، ثبت و تحلیل رخدادها</span>
+          </div>
+        </div>
+
+        <div class="grid grid-3" style="margin-top:22px;">
+          <article class="usecase-card reveal">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>تأخیر پایین</h3>
+            <p>پردازش نزدیک به منبع داده، تصمیم‌گیری در کسری از ثانیه را ممکن می‌کند.</p>
+          </article>
+          <article class="usecase-card reveal" data-delay="0.08s">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M9 12h6"/></svg>
+            </div>
+            <h3>حریم خصوصی داده</h3>
+            <p>تصاویر و داده‌های حساس، درون شبکه کارخانه باقی می‌مانند و به بیرون ارسال نمی‌شوند.</p>
+          </article>
+          <article class="usecase-card reveal" data-delay="0.16s">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a7 7 0 0 1 14 0"/><path d="M8.5 16a4 4 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="m3 3 18 18"/></svg>
+            </div>
+            <h3>تداوم بدون اینترنت</h3>
+            <p>سامانه در حالت آفلاین نیز به کار خود ادامه می‌دهد؛ مناسب برای سایت‌های دورافتاده.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">حوزه‌های کاربرد</span>
+          <h2 class="section-title">راهکارهایی که مسئله واقعی را حل می‌کنند</h2>
+          <p>نمونه‌هایی از کاربرد بینایی ماشین و کنترل هوشمند که می‌توانند به صورت اختصاصی برای فرآیند شما طراحی شوند.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M4 20V9l6-4v15M10 20V5l10-3v18"/><path d="M7 11v1M7 14v1M14 8h2M14 12h2M14 16h2"/></svg>
+            </div>
+            <h3>صنعت و کنترل کیفیت</h3>
+            <p>تشخیص عیب سطحی، اندازه‌گیری ابعاد، شمارش قطعات و تفکیک محصول سالم از معیوب؛ به‌صورت خودکار و با ثبت آماری نتایج.</p>
+            <div class="tag-row">
+              <span class="tag tag--fa">بازرسی بصری</span>
+              <span class="tag tag--fa">کنترل ابعادی</span>
+              <span class="tag tag--fa">شمارش قطعات</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-delay="0.08s">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c5-2 8-6 8-11V5l-8-2-8 2v5c0 5 3 9 8 11Z"/><path d="M12 8v6M9 11h6"/></svg>
+            </div>
+            <h3>کشاورزی دقیق</h3>
+            <p>پایش سلامت برگ و میوه، شناسایی آفات و علف هرز و هدایت سم‌پاشی هدفمند؛ کاهش مصرف نهاده و افزایش بهره‌وری.</p>
+            <div class="tag-row">
+              <span class="tag tag--fa">پایش محصول</span>
+              <span class="tag tag--fa">سم‌پاشی هوشمند</span>
+              <span class="tag tag--fa">پهپاد کشاورزی</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-delay="0.16s">
+            <div class="card-icon card-icon--blue">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><circle cx="12" cy="10" r="2.5"/><path d="M12 12.5V16"/></svg>
+            </div>
+            <h3>امنیت و نظارت هوشمند</h3>
+            <p>شناسایی افراد و خودروها، تشخیص رفتار پرخطر، ورود غیرمجاز و هشدار خودکار؛ با حفظ محرمانگی داده در شبکه داخلی.</p>
+            <div class="tag-row">
+              <span class="tag tag--fa">شناسایی و ردیابی</span>
+              <span class="tag tag--fa">هشدار هوشمند</span>
+              <span class="tag tag--fa">تحلیل رفتار</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-delay="0.24s">
+            <div class="card-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 4h6"/><circle cx="9" cy="14" r="1.2"/><circle cx="15" cy="14" r="1.2"/><path d="M4 13H2M22 13h-2"/></svg>
+            </div>
+            <h3>رباتیک و ناوبری</h3>
+            <p>هدایت ربات‌های زمینی و پرنده بر اساس بینایی، موقعیت‌یابی در محیط ناشناخته و کنترل مکانیزم‌های دقیق با بازخورد تصویری.</p>
+            <div class="tag-row">
+              <span class="tag tag--fa">ناوبری بصری</span>
+              <span class="tag tag--fa">AGV / UAV</span>
+              <span class="tag tag--fa">Visual Servoing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Edge vs Cloud -->
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">انتخاب معماری</span>
+          <h2 class="section-title">چرا استقرار لبه‌ای برای صنعت مناسب‌تر است؟</h2>
+          <p>مقایسه‌ای کوتاه میان پردازش روی دستگاه و اتکای کامل به سرویس ابری؛ انتخاب نهایی به نیاز پروژه بستگی دارد.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th scope="col">ویژگی</th>
+                <th scope="col">استقرار لبه‌ای (Edge)</th>
+                <th scope="col">پردازش ابری (Cloud)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>تأخیر تصمیم‌گیری</td>
+                <td class="yes">بسیار پایین و قابل پیش‌بینی</td>
+                <td>وابسته به شبکه</td>
+              </tr>
+              <tr>
+                <td>تداوم در قطعی اینترنت</td>
+                <td class="yes"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> فعال</td>
+                <td>محدود یا متوقف</td>
+              </tr>
+              <tr>
+                <td>حریم خصوصی تصاویر</td>
+                <td class="yes"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> داده در شبکه داخلی</td>
+                <td>نیازمند سیاست امنیتی</td>
+              </tr>
+              <tr>
+                <td>هزینه پهنای باند</td>
+                <td class="yes"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> حداقلی</td>
+                <td>وابسته به حجم ویدئو</td>
+              </tr>
+              <tr>
+                <td>مناسب برای خط تولید بلادرنگ</td>
+                <td class="yes"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> بله</td>
+                <td>با محدودیت</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="spotlight reveal">
+          <div>
+            <span class="eyebrow">محصولات و ماژول‌ها</span>
+            <h2>راهکار اختصاصی، فراتر از یک محصول آماده</h2>
+            <p>
+              ما در رصد پویان شریف، محصولات و ماژول‌های سخت‌افزاری/نرم‌افزاری تخصصی را متناسب با نیاز هر پروژه توسعه می‌دهیم. به دلیل ماهیت اختصاصی و محرمانه بودن برخی پروژه‌ها، کاتالوگ محصولات در سایت درج نشده است. برای دریافت مشخصات فنی، دموی محصولات و مشاوره، لطفاً با ما تماس بگیرید.
+            </p>
+            <a class="btn btn--primary" href="contact.html?topic=products">
+              دریافت اطلاعات محصولات
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            </a>
+          </div>
+
+          <div class="spotlight-panel" aria-label="شرایط ارائه محصولات">
+            <div class="spotlight-row"><span>سطح دسترسی به کاتالوگ</span><b>با هماهنگی و NDA</b></div>
+            <div class="spotlight-row"><span>دموی محصول</span><b class="is-teal">حضوری یا آنلاین</b></div>
+            <div class="spotlight-row"><span>سفارشی‌سازی</span><b>متناسب با پروژه</b></div>
+            <div class="spotlight-row"><span>مستندات فنی</span><b>در محدوده توافق</b></div>
+            <div class="spotlight-row"><span>پشتیبانی پس از تحویل</span><b class="is-teal">فعال</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech stack -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="split">
+          <div class="split-content reveal">
+            <span class="eyebrow">پشته فناوری</span>
+            <h2 class="section-title section-title--sm">ابزارها، در خدمت راهکار</h2>
+            <p class="lead">انتخاب فناوری تابع نیاز پروژه است؛ نه وابستگی به یک ابزار خاص. با این حال، تجربه عملی ما در این اکوسیستم متمرکز است.</p>
+          </div>
+          <div class="tag-row reveal" style="margin-top:0;gap:9px;">
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">TensorRT</span>
+            <span class="tag">ONNX</span>
+            <span class="tag">NVIDIA Jetson</span>
+            <span class="tag">ROS / ROS2</span>
+            <span class="tag">PLC</span>
+            <span class="tag">SCADA</span>
+            <span class="tag">OPC UA</span>
+            <span class="tag">Modbus</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-line">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <span class="eyebrow">مشاوره تخصصی</span>
+            <h2 style="margin-top:16px;">راهکار مناسب شما را با هم طراحی کنیم.</h2>
+            <p>اگر مطمئن نیستید بینایی ماشین چه اندازه می‌تواند به فرآیند شما کمک کند، یک جلسه فنی کوتاه نقطه شروع خوبی است.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--primary btn--lg" href="contact.html">
+              درخواست مشاوره تخصصی
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="رصد پویان شریف">
+            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="46" height="46" rx="14" fill="#0a1520" stroke="#1b3243"/>
+              <path d="M10 24c4.5-8 9.2-12 14-12s9.5 4 14 12c-4.5 8-9.2 12-14 12s-9.5-4-14-12Z" stroke="#5eead4" stroke-width="1.6" opacity=".85"/>
+              <circle cx="24" cy="24" r="5.2" stroke="#5eead4" stroke-width="1.6"/>
+              <circle cx="24" cy="24" r="1.9" fill="#2fe0c2"/>
+              <path d="M14.5 14.5h-4v4M33.5 14.5h4v4M14.5 33.5h-4v-4M33.5 33.5h4v-4" stroke="#2fe0c2" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">رصد پویان شریف</span>
+              <span class="brand-en">Rasad Pouyan Sharif</span>
+            </span>
+          </a>
+          <p>توسعه‌دهنده راهکارهای هوشمند بینایی ماشین، پردازش تصویر و اتوماسیون صنعتی؛ با تکیه بر دانش بومی و الگوریتم‌های اختصاصی.</p>
+          <div class="social-row" aria-label="شبکه‌های اجتماعی">
+            <a class="social-btn" href="https://www.linkedin.com/company/rasadpouyan" target="_blank" rel="noopener noreferrer" aria-label="لینکدین">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.49 2.49 0 1 1 5 8.48a2.49 2.49 0 0 1-.02-4.98ZM3 9.75h4v10.75H3V9.75Zm6.5 0h3.83v1.47h.05c.53-.95 1.84-1.95 3.79-1.95 4.05 0 4.8 2.5 4.8 5.75v5.48h-4v-4.86c0-1.16-.02-2.65-1.7-2.65-1.7 0-1.96 1.26-1.96 2.57v4.94h-3.8V9.75Z"/></svg>
+            </a>
+            <a class="social-btn" href="https://t.me/rasadpouyan" target="_blank" rel="noopener noreferrer" aria-label="تلگرام">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 3.3c-.3-.3-.8-.4-1.3-.2L2.6 10.4c-.6.2-.9.7-.8 1.3.1.5.5.9 1.1 1l4.1 1.2 1.5 4.9c.1.4.4.7.8.8h.2c.3 0 .6-.2.8-.4l2.5-2.6 4.4 3.2c.3.2.6.3.9.3.2 0 .3 0 .5-.1.4-.2.7-.5.8-1L22.1 4.5c.1-.5 0-.9-.4-1.2ZM9.8 14.2l-.6 3.2-1-3.3 9.5-6-7.9 6.1Z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/989120000000" target="_blank" rel="noopener noreferrer" aria-label="واتس‌اپ">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4 0-.5.1-.7l.5-.6c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>نقشه سایت</h3>
+          <div class="footer-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="about.html">درباره ما</a>
+            <a href="services.html">حوزه فعالیت</a>
+            <a href="capabilities.html">توانمندی‌ها و راهکارها</a>
+            <a href="blog.html">اخبار و مقالات</a>
+            <a href="contact.html">ارتباط با ما</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>راهکارها</h3>
+          <div class="footer-links">
+            <a href="services.html#vision">بینایی ماشین</a>
+            <a href="services.html#automation">اتوماسیون صنعتی</a>
+            <a href="services.html#control">سیستم‌های کنترلی</a>
+            <a href="services.html#specialized">پردازش تصویر تخصصی</a>
+            <a href="capabilities.html#products">محصولات و ماژول‌ها</a>
+          </div>
+        </div>
+
+        <div class="footer-col footer-col--contact">
+          <h3>ارتباط با ما</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="fa">تهران، خیابان آزادی، دفتر مرکزی رصد پویان شریف</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <a href="tel:+982166002500">۰۲۱-۶۶۰۰۲۵۰۰</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 7 10-7"/></svg>
+              <a href="mailto:info@rasadpouyan.ir">info@rasadpouyan.ir</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span class="fa">شنبه تا چهارشنبه، ۹:۰۰ تا ۱۷:۰۰</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© ۲۰۲۴ رصد پویان شریف. تمامی حقوق محفوظ است.</p>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">قوانین و حریم خصوصی</a>
+          <a href="contact.html">تماس با ما</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

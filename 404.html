@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه یافت نشد | رصد پویان شریف</title>
+  <meta name="description" content="صفحه مورد نظر پیدا نشد.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#060a12">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/light-theme.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      var saved = null;
+      try { saved = localStorage.getItem("rps-theme"); } catch (e) {}
+      var param = null;
+      try { param = new URLSearchParams(window.location.search).get("theme"); } catch (e) {}
+      var theme = (param === "light" || param === "dark")
+        ? param
+        : (saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+      d.setAttribute("data-theme", theme);
+      if (param === "light" || param === "dark") {
+        try { localStorage.setItem("rps-theme", theme); } catch (e) {}
+      }
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "light" ? "#f3f7fb" : "#060a12");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="رصد پویان شریف — صفحه اصلی">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="#0a1520" stroke="#1b3243"/>
+          <path d="M10 24c4.5-8 9.2-12 14-12s9.5 4 14 12c-4.5 8-9.2 12-14 12s-9.5-4-14-12Z" stroke="#5eead4" stroke-width="1.6" opacity=".85"/>
+          <circle cx="24" cy="24" r="5.2" stroke="#5eead4" stroke-width="1.6"/>
+          <circle cx="24" cy="24" r="1.9" fill="#2fe0c2"/>
+          <path d="M14.5 14.5h-4v4M33.5 14.5h4v4M14.5 33.5h-4v-4M33.5 33.5h4v-4" stroke="#2fe0c2" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">رصد پویان شریف</span>
+          <span class="brand-en">Rasad Pouyan Sharif</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" id="primary-nav" aria-label="ناوبری اصلی">
+        <a class="nav-link" href="index.html">خانه</a>
+        <a class="nav-link" href="about.html">درباره ما</a>
+        <a class="nav-link" href="services.html">حوزه فعالیت</a>
+        <a class="nav-link" href="capabilities.html">توانمندی‌ها</a>
+        <a class="nav-link" href="blog.html">مقالات</a>
+        <a class="nav-link" href="contact.html">ارتباط با ما</a>
+        <a class="btn btn--primary nav-cta" href="contact.html">درخواست مشاوره تخصصی</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">
+          درخواست مشاوره تخصصی
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        </a>
+                <button class="theme-toggle" type="button" aria-label="تغییر به پوسته روشن" aria-pressed="false" title="تغییر پوسته روشن / تاریک">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="باز و بستن منوی اصلی" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" style="min-height:70vh;display:flex;align-items:center;">
+      <div class="container">
+        <span class="eyebrow">خطای ۴۰۴</span>
+        <div style="font-size:clamp(70px,12vw,140px);font-weight:900;line-height:1.1;letter-spacing:-0.04em;margin-top:10px;" class="text-grad">۴۰۴</div>
+        <h1 style="margin-top:8px;">این صفحه از دید موتور بینایی ما خارج شد!</h1>
+        <p class="lead" style="max-width:38em;">آدرسی که دنبال آن بودید وجود ندارد یا منتقل شده است. می‌توانید به صفحه اصلی برگردید یا مستقیماً با تیم ما در ارتباط باشید.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="index.html">
+            بازگشت به صفحه اصلی
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="contact.html">ارتباط با ما</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:0;">
+        <p>© ۲۰۲۴ رصد پویان شریف. تمامی حقوق محفوظ است.</p>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">قوانین و حریم خصوصی</a>
+          <a href="contact.html">تماس با ما</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
