@@ -83,8 +83,8 @@ website rasadpuyan/
 - برای نمایش مستقیم یک پوسته می‌توانید از پارامتر `?theme=` استفاده کنید:
 
 ```
-https://www.rasadpouyan.ir/?theme=light
-https://www.rasadpouyan.ir/?theme=dark
+https://rasadpouyan.ir/?theme=light
+https://rasadpouyan.ir/?theme=dark
 ```
 
 پارامتر `theme` هنگام جابه‌جایی دستی از آدرس حذف می‌شود تا انتخاب جدید کاربر در بازدیدهای بعدی حفظ شود.
