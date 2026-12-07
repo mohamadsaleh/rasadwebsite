@@ -45,13 +45,18 @@ website rasadpuyan/
 │   ├── edge-ai-industrial-automation.html
 │   ├── camera-to-plc.html
 │   └── machine-vision-agriculture.html
+├── logo.jpg                    فایل اصلی لوگو (منبع)
 ├── assets/
 │   ├── css/style.css           استایل پایه و پوسته تاریک
 │   ├── css/light-theme.css     پوسته روشن (Theme Light)
 │   ├── js/main.js              منو، تم، انیمیشن‌ها و نوار مطالعه
 │   ├── fonts/Vazirmatn.woff2   فونت فارسی وزیرمتن (متغیر)
 │   ├── fonts/OFL.txt           مجوز فونت
-│   ├── favicon.svg             آیکون سایت
+│   ├── logo-full.png           لوگوی کامل برای فوتر
+│   ├── logo-mark.png           نشان R برای هدر
+│   ├── favicon.ico             فاوآیکون سایت
+│   ├── apple-touch-icon.png    آیکون موبایل
+│   ├── icon-192.png / icon-512.png
 │   └── *.jpg                   تصاویر سایت
 ├── robots.txt
 ├── sitemap.xml
@@ -166,6 +171,11 @@ wa.me/989912146956
 
 ### ۴) تصاویر و فونت
 
+- لوگوی اصلی شرکت در فایل `logo.jpg` (ریشه پروژه) قرار دارد. نسخه‌های بهینه‌شده برای هدر، فوتر و فاوآیکون در پوشه `assets` قرار گرفته‌اند:
+  - `assets/logo-mark.png` برای نشان هدر
+  - `assets/logo-full.png` برای فوتر
+  - `assets/favicon.ico` و `assets/favicon-16.png` / `favicon-32.png` برای نوار مرورگر
+  - `assets/apple-touch-icon.png`، `assets/icon-192.png` و `assets/icon-512.png` برای موبایل و داده ساختاریافته
 - فونت **Vazirmatn** با مجوز SIL Open Font License 1.1 استفاده شده است (`assets/fonts/OFL.txt`).
 - تصاویر از Unsplash انتخاب و به صورت محلی ذخیره شده‌اند. در صورت نیاز به استفاده تجاری، شرایط مجوز Unsplash را بررسی کنید و در صورت تمایل، اعتبار عکاسان را در سایت درج نمایید.
 - برای تغییر تصاویر، فایل‌ها را در پوشه `assets` جایگزین کنید یا مسیر `src` را در HTML تغییر دهید.
