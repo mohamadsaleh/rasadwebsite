@@ -101,7 +101,10 @@ https://rasadpouyan.ir/?theme=dark
 - **دامنه اصلی:** `https://rasadpouyan.ir`
 - فایل `CNAME` در ریشه مخزن قرار دارد و مقدار آن `rasadpouyan.ir` است.
 - تمام آدرس‌های `canonical`، `og:url`، `og:image`، `sitemap.xml` و `robots.txt` به دامنه بدون `www` تغییر کرده‌اند.
-- GitHub Pages برای این مخزن فعال شده است. آدرس موقت پروژه: `https://mohamadsaleh.github.io/rasadwebsite/`
+- GitHub Pages برای این مخزن فعال شده است.
+- **HTTPS فعال است** و گواهی معتبر Let's Encrypt برای `rasadpouyan.ir` و `www.rasadpouyan.ir` صادر شده است.
+- دامنه `www` به `https://rasadpouyan.ir` ریدایرکت می‌شود.
+- گزینه **Enforce HTTPS** در تنظیمات Pages فعال شده است.
 
 ### رکوردهای DNS مورد نیاز
 
@@ -124,7 +127,7 @@ https://rasadpouyan.ir/?theme=dark
 - اگر سرویس DNS شما از `ALIAS`/`ANAME` برای ریشه دامنه پشتیبانی می‌کند، می‌توانید به‌جای چهار رکورد A از `ALIAS @ → mohamadsaleh.github.io` استفاده کنید.
 - در Cloudflare، رکوردها را ابتدا روی حالت **DNS only** (ابر خاکستری) قرار دهید تا GitHub بتواند گواهی SSL را صادر کند؛ بعد از فعال‌شدن HTTPS می‌توانید در صورت نیاز Proxy را روشن کنید.
 - انتشار DNS معمولاً چند دقیقه تا چند ساعت طول می‌کشد. برای بررسی: `nslookup rasadpouyan.ir 8.8.8.8`
-- پس از موفقیت DNS Check در تنظیمات Pages، گزینه **Enforce HTTPS** را فعال کنید. گواهی SSL ممکن است تا ۲۴ ساعت زمان ببرد.
+- پس از موفقیت DNS Check در تنظیمات Pages، گزینه **Enforce HTTPS** را فعال کنید. گواهی SSL ممکن است تا ۲۴ ساعت زمان ببرد. در این پروژه گواهی صادر و HTTPS فعال شده است.
 - در صورت درخواست GitHub برای اثبات مالکیت دامنه، رکورد TXT پیشنهادی را دقیقاً با همان نام و مقدار در پنل DNS ثبت کنید.
 
 ---
