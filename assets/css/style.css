@@ -204,6 +204,30 @@ button { cursor: pointer; border: 0; background: none; }
 
 .footer-brand > .knowledge-badge { margin-top: 12px; }
 
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-danesh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  flex: none;
+}
+.footer-danesh img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.footer-danesh .danesh-logo-on-light { display: none; }
+.footer-danesh .danesh-logo-on-dark { display: block; }
+html[data-theme="light"] .footer-danesh .danesh-logo-on-light { display: block; }
+html[data-theme="light"] .footer-danesh .danesh-logo-on-dark { display: none; }
+
 .knowledge-panel {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
