@@ -635,3 +635,19 @@ html[data-theme="light"] .post-meta {
 }
 
 html[data-theme="light"] .field .error-msg { color: var(--danger); }
+
+/* ---------- Knowledge-based company badge ---------- */
+html[data-theme="light"] .knowledge-badge {
+  border-color: #b9e7d5;
+  background: #eafaf3;
+  color: #067a52;
+}
+html[data-theme="light"] .knowledge-panel {
+  border-color: #cfeee1;
+  background:
+    radial-gradient(620px 240px at 8% 0%, rgba(52, 211, 153, 0.1), transparent 65%),
+    #ffffff;
+  box-shadow: 0 12px 40px -34px rgba(15, 45, 75, 0.25);
+}
+html[data-theme="light"] .knowledge-panel p { color: var(--muted); }
+
