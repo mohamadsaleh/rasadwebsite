@@ -438,6 +438,29 @@ html[data-theme="light"] .info-item b,
 html[data-theme="light"] .info-item a { color: var(--text); }
 html[data-theme="light"] .info-item a:hover { color: #087e6e; }
 
+html[data-theme="light"] .contact-panel {
+  border-color: #dfe8f1;
+  background: #ffffff;
+  box-shadow: 0 22px 60px -40px rgba(15, 45, 75, 0.3);
+}
+html[data-theme="light"] .contact-panel > p { color: var(--muted); }
+html[data-theme="light"] .contact-channel {
+  border-color: #e0e9f2;
+  background: #f8fbfe;
+}
+html[data-theme="light"] .contact-channel:hover {
+  border-color: rgba(11, 157, 135, 0.3);
+  background: #fbfefd;
+}
+html[data-theme="light"] .contact-channel small { color: var(--muted-2); }
+html[data-theme="light"] .contact-channel b { color: var(--text); }
+html[data-theme="light"] .contact-channel .channel-arrow { color: var(--muted-2); }
+html[data-theme="light"] .contact-channel:hover .channel-arrow { color: #087e6e; }
+html[data-theme="light"] .contact-note {
+  border-top-color: #e1e9f1;
+  color: var(--muted);
+}
+
 html[data-theme="light"] .form-card {
   border-color: #dfe8f1;
   background: #ffffff;
